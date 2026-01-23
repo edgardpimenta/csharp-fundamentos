@@ -1,4 +1,11 @@
-.vs/
+# Visual Studio
+.vs/
 *.vsidx
+
+# Build .NET
 bin/
 obj/
+
+# Outros
+*.user
+*.suo
