@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\fatack\\Desktop\\csharp-fundamentos\\dia02_if-else\\Ex12 \u2014 Temperatura do dia\\Ex12_temperaturadoDia\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{7AD92BED-F4C2-4F97-A031-6911A7AAB1CD}|Ex12_temperaturadoDia\\Ex12_temperaturadoDia.csproj|c:\\users\\fatack\\desktop\\csharp-fundamentos\\dia02_if-else\\ex12 \u2014 temperatura do dia\\ex12_temperaturadodia\\ex12_temperaturadodia\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7AD92BED-F4C2-4F97-A031-6911A7AAB1CD}|Ex12_temperaturadoDia\\Ex12_temperaturadoDia.csproj|solutionrelative:ex12_temperaturadodia\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\fatack\\Desktop\\csharp-fundamentos\\dia02_if-else\\Ex12 \u2014 Temperatura do dia\\Ex12_temperaturadoDia\\Ex12_temperaturadoDia\\Program.cs",
+              "RelativeDocumentMoniker": "Ex12_temperaturadoDia\\Program.cs",
+              "ToolTip": "C:\\Users\\fatack\\Desktop\\csharp-fundamentos\\dia02_if-else\\Ex12 \u2014 Temperatura do dia\\Ex12_temperaturadoDia\\Ex12_temperaturadoDia\\Program.cs",
+              "RelativeToolTip": "Ex12_temperaturadoDia\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-21T01:41:03.645Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

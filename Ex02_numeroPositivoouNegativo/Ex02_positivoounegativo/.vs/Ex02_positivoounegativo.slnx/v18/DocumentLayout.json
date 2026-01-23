@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\fatack\\Desktop\\csharp-fundamentos\\dia02_if-else\\Ex02_numeroPositivoouNegativo\\Ex02_positivoounegativo\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{F47223F5-C343-4D62-B2E1-ED0678D3EFC1}|Ex02_positivoounegativo\\Ex02_positivoounegativo.csproj|c:\\users\\fatack\\desktop\\csharp-fundamentos\\dia02_if-else\\ex02_numeropositivoounegativo\\ex02_positivoounegativo\\ex02_positivoounegativo\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F47223F5-C343-4D62-B2E1-ED0678D3EFC1}|Ex02_positivoounegativo\\Ex02_positivoounegativo.csproj|solutionrelative:ex02_positivoounegativo\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\fatack\\Desktop\\csharp-fundamentos\\dia02_if-else\\Ex02_numeroPositivoouNegativo\\Ex02_positivoounegativo\\Ex02_positivoounegativo\\Program.cs",
+              "RelativeDocumentMoniker": "Ex02_positivoounegativo\\Program.cs",
+              "ToolTip": "C:\\Users\\fatack\\Desktop\\csharp-fundamentos\\dia02_if-else\\Ex02_numeroPositivoouNegativo\\Ex02_positivoounegativo\\Ex02_positivoounegativo\\Program.cs",
+              "RelativeToolTip": "Ex02_positivoounegativo\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-15T00:08:33.171Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

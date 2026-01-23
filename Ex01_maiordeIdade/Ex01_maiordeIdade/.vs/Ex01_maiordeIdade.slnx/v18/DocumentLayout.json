@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\fatack\\Desktop\\csharp-fundamentos\\dia02_if-else\\Ex01_maiordeIdade\\Ex01_maiordeIdade\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{D0F31375-94C8-454E-02E3-E66D8CB94DED}|Ex01_maiordeIdade\\Ex01_maiordeIdade.csproj|c:\\users\\fatack\\desktop\\csharp-fundamentos\\dia02_if-else\\ex01_maiordeidade\\ex01_maiordeidade\\ex01_maiordeidade\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D0F31375-94C8-454E-02E3-E66D8CB94DED}|Ex01_maiordeIdade\\Ex01_maiordeIdade.csproj|solutionrelative:ex01_maiordeidade\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\fatack\\Desktop\\csharp-fundamentos\\dia02_if-else\\Ex01_maiordeIdade\\Ex01_maiordeIdade\\Ex01_maiordeIdade\\Program.cs",
+              "RelativeDocumentMoniker": "Ex01_maiordeIdade\\Program.cs",
+              "ToolTip": "C:\\Users\\fatack\\Desktop\\csharp-fundamentos\\dia02_if-else\\Ex01_maiordeIdade\\Ex01_maiordeIdade\\Ex01_maiordeIdade\\Program.cs",
+              "RelativeToolTip": "Ex01_maiordeIdade\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-14T05:03:17.751Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
